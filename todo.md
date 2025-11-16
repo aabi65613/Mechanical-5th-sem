@@ -6,10 +6,10 @@
 - [x] Create sample data structure documentation for user reference
 
 ## Pages & Routes
-- [ ] Home page (year selector) - `/` route
-- [ ] Year-wise questions listing page - `/[year]` route with accordion Q&A
-- [ ] Detailed question analysis page - `/[year]/[qid]` route showing chapter, formula, cross-year repeats
-- [ ] All formulas page - `/formulas/[year]` route
+- [x] Home page (year selector) - `/` route
+- [x] Year-wise questions listing page - `/[year]` route with accordion Q&A
+- [x] Detailed question analysis page - `/[year]/[qid]` route showing chapter, formula, cross-year repeats
+- [x] All formulas page - `/formulas/[year]` route
 
 ## Core Features
 - [ ] Year-wise navigation with clean UI
