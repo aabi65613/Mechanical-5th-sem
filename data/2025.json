@@ -1,0 +1,16 @@
+{
+  "year": 2025,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "question": "Question text goes here",
+      "answer": "Answer text goes here",
+      "chapter": "ch1",
+      "topic": "topic1",
+      "formula": "Formula or concept used",
+      "difficulty": "easy",
+      "repeatedIn": []
+    }
+  ]
+}

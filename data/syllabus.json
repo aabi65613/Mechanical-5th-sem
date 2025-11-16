@@ -1,0 +1,32 @@
+{
+  "chapters": [
+    {
+      "id": "ch1",
+      "name": "Chapter 1",
+      "topics": [
+        {
+          "id": "topic1",
+          "name": "Topic 1"
+        },
+        {
+          "id": "topic2",
+          "name": "Topic 2"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "name": "Chapter 2",
+      "topics": [
+        {
+          "id": "topic3",
+          "name": "Topic 3"
+        },
+        {
+          "id": "topic4",
+          "name": "Topic 4"
+        }
+      ]
+    }
+  ]
+}
