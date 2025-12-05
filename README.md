@@ -1,55 +1,30 @@
-# ⚙️ Mechanical 5th Semester Project
+# 📚 Mechanical 5th Semester Question Paper Repository
 
 ## Project Overview
-This repository contains the source code for a full-stack web application developed as part of the 5th Semester Mechanical Engineering curriculum. The project is structured to demonstrate proficiency in modern web development practices, integrating both frontend and backend components.
+This repository serves as a dedicated, organized online resource for accessing the question papers for the 5th Semester of Mechanical Engineering. It was created to provide a simple, centralized, and easily accessible platform for students to prepare for examinations.
 
 ## 🚀 Features
-*   **Client-Side Interface:** A responsive and interactive user interface built with React.
-*   **Server-Side Logic:** A robust backend to handle business logic and data persistence.
-*   **Modular Structure:** Clear separation of concerns with dedicated `client`, `server`, and `shared` directories.
+*   **Centralized Access:** All question papers are stored in one location.
+*   **Simple Interface:** Designed for quick navigation and retrieval of documents.
+*   **Accessibility:** Hosted on GitHub Pages for reliable, free access.
 
 ## 🛠️ Technology Stack
-*   **Frontend:** React, TypeScript, Vite
-*   **Backend:** Node.js (inferred from file structure)
-*   **Database:** *[To be specified by the user, e.g., MySQL, MongoDB]*
-*   **Build Tools:** Vite, pnpm
+*   **Frontend:** HTML, CSS (for basic styling)
+*   **Hosting:** GitHub Pages
 
-## 💻 Getting Started
+## 💻 Accessing the Papers
 
-### Prerequisites
-*   Node.js (v18+)
-*   pnpm package manager
+1.  **Visit the Live Site:**
+    *   [Insert link to deployed application here] (e.g., `https://aabi65613.github.io/Mechanical-5th-sem/`)
 
-### Installation and Setup
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/aabi65613/Mechanical-5th-sem.git
-    cd Mechanical-5th-sem
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    pnpm install
-    ```
-
-3.  **Configure Environment Variables:**
-    Create a `.env` file in the root directory and add necessary configuration (e.g., database connection strings, API keys).
-
-4.  **Run the application:**
-    *   **Start the server:**
-        ```bash
-        # Command to start the server (e.g., pnpm run start:server)
-        ```
-    *   **Start the client:**
-        ```bash
-        # Command to start the client (e.g., pnpm run dev)
-        ```
+2.  **Browse the Repository:**
+    *   The question papers are organized within the repository structure for easy download.
 
 ## 🔗 Live Demo
 *   **Live URL:** *[Insert link to deployed application here]*
 
 ## 📸 Screenshots
-*   *[Add a screenshot of the application here]*
+*   *[Add a screenshot of the website interface here]*
 
 ---
-*Note: This README is a template based on the repository's file structure. Please update the "Database," "Run the application" commands, "Live Demo," and "Screenshots" sections with the specific details of your project.*
+*Note: Please update the "Live URL" and "Screenshots" sections with the specific details of your deployed website.*
